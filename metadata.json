@@ -1,0 +1,6 @@
+{
+  "name": "Diseño Sonreir - Clínica de Diseño de Sonrisa y Estética Dental",
+  "description": "Plataforma inteligente de diseño de sonrisa digital, estética dental, simulación interactiva antes/después, evaluación fotográfica de pacientes con Gemini AI y gestión de casos clínicos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
